@@ -1,0 +1,4 @@
+@StudentCourse_API_HostAddress = http://localhost:5000
+
+GET {{StudentCourse_API_HostAddress}}/api/students
+Accept: application/json
